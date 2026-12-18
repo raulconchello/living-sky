@@ -54,6 +54,9 @@ public class LiveHarness {
                     e != null ? e.model : "none", e != null ? e.members : 0,
                     o != null ? String.format(Locale.US, "; radar %s; station %s %s, %.1f km, %s", o.radarIssueMs > 0 ? Math.round((nowMs - o.radarIssueMs) / 60000.0) + " min old" : "none",
                             o.station, o.condition, o.distKm, o.obsMs > 0 ? Math.round((nowMs - o.obsMs) / 60000.0) + " min old" : "-") : "");
+            // ---- the location line without the phone's geocoder (Nominatim, else the nearest town)
+            StringBuilder plog = new StringBuilder();
+            System.out.println("PLACE   " + PlaceNames.resolve(null, null, lat, lon, "en", null, plog) + (plog.length() > 0 ? "  [" + plog.toString().trim() + "]" : ""));
             // ---- now
             WxState st = WxClass.classify(tl.now, WxClass.NOW);
             boolean night = Sun.elevation(now, lat, lon) < -0.83;

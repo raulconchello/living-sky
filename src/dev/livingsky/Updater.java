@@ -422,19 +422,31 @@ final class Updater {
         return null;
     }
 
-    /** Cached reverse geocode; looked up again when we have moved more than 400 m. */
+    /** Version of the naming rules: a name cached under older rules is looked up again (2: no province names). */
+    static final int NAME_RULES = 2;
+
+    /**
+     * Cached reverse geocode; looked up again when we have moved more than 400 m. Without a fresh name (offline, the
+     * lookup failed) the cached one only while within 5 km of where it was found, else the hand-drawn place's name,
+     * else none: no name beats the name of a town we have left.
+     */
     static String placeName(Context c, Prefs prefs, double lat, double lon, boolean allowNetwork, boolean force) {
         String n = prefs.placeName();
-        boolean near = !n.isEmpty() && Locator.distanceKm(lat, lon, prefs.nameLat(), prefs.nameLon()) < 0.4;
-        if ((near && !force) || !allowNetwork) return n;
-        String fresh = Locator.placeName(c, lat, lon);
+        double moved = n.isEmpty() ? Double.MAX_VALUE : Locator.distanceKm(lat, lon, prefs.nameLat(), prefs.nameLon());
+        boolean current = prefs.nameRules() == NAME_RULES;
+        if (moved < 0.4 && current && !force) return n;
+        Places.Place hp = Places.nearest(c, lat, lon, null);
+        String hand = hp != null ? hp.label : null;
+        String last = moved < 5 && current ? n : hand != null ? hand : moved < 5 ? n : "";
+        if (!allowNetwork) return last;
+        String fresh = Locator.placeName(c, lat, lon, hand);
         if (fresh != null && !fresh.isEmpty()) {
-            SharedPreferences.Editor e = prefs.edit().putString("placeName", fresh);
+            SharedPreferences.Editor e = prefs.edit().putString("placeName", fresh).putInt("nameRules", NAME_RULES);
             Prefs.putDouble(e, "nameLat", lat);
             Prefs.putDouble(e, "nameLon", lon);
             e.apply();
             return fresh;
         }
-        return n;
+        return last;
     }
 }

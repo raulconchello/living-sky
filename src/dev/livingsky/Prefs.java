@@ -78,6 +78,7 @@ final class Prefs {
     String placeName() { return sp.getString("placeName", ""); }
     double nameLat() { return Double.longBitsToDouble(sp.getLong("nameLat", 0)); }
     double nameLon() { return Double.longBitsToDouble(sp.getLong("nameLon", 0)); }
+    int nameRules() { return sp.getInt("nameRules", 0); }
 
     SharedPreferences.Editor edit() { return sp.edit(); }
 

@@ -4,7 +4,7 @@
 #   ./build.sh            build build/living-sky.apk
 #   ./build.sh install    build, install on the attached phone (adb) and refresh the widget
 #   ./build.sh desktop    run the pure-Java sky shaders on the PC (tools/DesktopSky.java) -> build/desktop-out
-#   ./build.sh test       the weather pipeline's invariant test on the PC (tools/TimelineTest.java)
+#   ./build.sh test       the weather pipeline's invariant test and the place-name checks on the PC (tools/TimelineTest.java, tools/PlaceNamesTest.java)
 #   ./build.sh live       live forecast + radar for Ulm, Barcelona, Malgrat, Chicago through the same code (tools/LiveHarness.java)
 #
 # Env: ANDROID_SDK (default $ANDROID_HOME, then ~/Android/Sdk), BUILD_TOOLS (35.0.0), PLATFORM (android-36),
@@ -31,8 +31,8 @@ mkdir -p "$B"
 
 if [[ "${1:-}" == "test" || "${1:-}" == "live" ]]; then
   rm -rf "$B/desktop-test" && mkdir -p "$B/desktop-test"
-  $JAVA_TOOL javac -nowarn -encoding UTF-8 -d "$B/desktop-test" src/dev/livingsky/render/*.java tools/TimelineTest.java tools/LiveHarness.java
-  if [[ "$1" == "test" ]]; then $JAVA_TOOL java -cp "$B/desktop-test" TimelineTest "${@:2}"
+  $JAVA_TOOL javac -nowarn -encoding UTF-8 -d "$B/desktop-test" src/dev/livingsky/render/*.java tools/TimelineTest.java tools/PlaceNamesTest.java tools/LiveHarness.java
+  if [[ "$1" == "test" ]]; then $JAVA_TOOL java -cp "$B/desktop-test" TimelineTest "${@:2}" && $JAVA_TOOL java -cp "$B/desktop-test" PlaceNamesTest
   else $JAVA_TOOL java -cp "$B/desktop-test" LiveHarness "${@:2}"; fi
   exit $?
 fi

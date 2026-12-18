@@ -12,9 +12,8 @@ import android.location.LocationManager;
 import android.os.CancellationSignal;
 import android.util.Log;
 
-import org.json.JSONObject;
+import dev.livingsky.render.PlaceNames;
 
-import java.net.URLEncoder;
 import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.CountDownLatch;
@@ -82,11 +81,13 @@ final class Locator {
     }
 
     /**
-     * "Sublocality, City" (e.g. "Weststadt, Ulm"), falling back to the city only. Platform Geocoder first; when it has
-     * no sublocality, OpenStreetMap Nominatim's suburb fills it in (generic User-Agent, coordinates only). Null when unknown.
+     * "Sublocality, City" (e.g. "Weststadt, Ulm"), or the city only. Platform Geocoder first, then OpenStreetMap
+     * ({@link PlaceNames}): Nominatim fills in a missing suburb or town (generic User-Agent, coordinates only); with no
+     * town at the point (a coarse fix in the sea or in open country) the nearest town, else fallbackCity. Never the
+     * province or state the geocoder also returns. Null when unknown.
      */
-    static String placeName(Context c, double lat, double lon) {
-        String sub = null, city = null, subAdmin = null, admin = null;
+    static String placeName(Context c, double lat, double lon, String fallbackCity) {
+        String sub = null, city = null;
         if (Geocoder.isPresent()) {
             try {
                 Geocoder g = new Geocoder(c, Locale.getDefault());
@@ -100,44 +101,16 @@ final class Locator {
                 List<Address> a = res.get();
                 if (a != null && !a.isEmpty()) {
                     Address ad = a.get(0);
-                    sub = ad.getSubLocality(); city = ad.getLocality(); subAdmin = ad.getSubAdminArea(); admin = ad.getAdminArea();
+                    sub = ad.getSubLocality(); city = ad.getLocality();
                 }
             } catch (Exception e) {
                 Log.w(TAG, "geocoder failed", e);
             }
         }
-        if (sub == null || sub.isEmpty() || city == null || city.isEmpty()) {
-            String[] n = nominatim(lat, lon);
-            if (n != null) {
-                if (sub == null || sub.isEmpty()) sub = n[0];
-                if (city == null || city.isEmpty()) city = n[1];
-                if (subAdmin == null || subAdmin.isEmpty()) subAdmin = n[2];
-                if (admin == null || admin.isEmpty()) admin = n[3];
-            }
-        }
-        return compose(sub, city, subAdmin, admin);
-    }
-
-    static String compose(String sub, String city, String subAdmin, String admin) {
-        if (city == null || city.isEmpty()) city = subAdmin != null && !subAdmin.isEmpty() ? subAdmin : admin;
-        if (city == null || city.isEmpty()) return sub == null || sub.isEmpty() ? null : sub;
-        if (sub != null && !sub.isEmpty() && !sub.equalsIgnoreCase(city)) return sub + ", " + city;
-        return city;
-    }
-
-    /** OpenStreetMap reverse geocoding with a generic User-Agent: {suburb, city, county, state} or null. */
-    static String[] nominatim(double lat, double lon) {
-        try {
-            String url = String.format(Locale.US, "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=%.4f&lon=%.4f&zoom=14&accept-language=", lat, lon)
-                    + URLEncoder.encode(Locale.getDefault().getLanguage(), "UTF-8");
-            JSONObject a = new JSONObject(WeatherClient.httpGet(url, 12000)).getJSONObject("address");
-            String sub = a.optString("suburb", a.optString("city_district", a.optString("quarter", "")));
-            String city = a.optString("city", a.optString("town", a.optString("village", a.optString("municipality", ""))));
-            return new String[]{sub, city, a.optString("county", ""), a.optString("state", "")};
-        } catch (Exception e) {
-            Log.w(TAG, "nominatim failed: " + e);
-            return null;
-        }
+        StringBuilder log = new StringBuilder();
+        String name = PlaceNames.resolve(sub, city, lat, lon, Locale.getDefault().getLanguage(), fallbackCity, log);
+        if (log.length() > 0) Log.w(TAG, "place name: " + log.toString().trim());
+        return name;
     }
 
     static double distanceKm(double lat1, double lon1, double lat2, double lon2) {
