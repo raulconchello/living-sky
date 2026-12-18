@@ -403,7 +403,11 @@ final class Updater {
         Log.i(Locator.TAG, b.toString());
     }
 
-    /** Live coarse location; a fresh fix when the last one is old or a forced refresh. Remembered in prefs. */
+    /**
+     * Live location (approximate, or precise when the user allows it); a fresh fix when the last one is old or a forced
+     * refresh. Rounded to 0.001 deg (~100 m), enough for the town, the neighbourhood and every weather grid, so no
+     * online service ever gets a precise position. Remembered in prefs.
+     */
     static double[] liveLocation(Context c, Prefs prefs, int fetch) {
         Location l = Locator.lastKnown(c);
         long age = l == null ? Long.MAX_VALUE : System.currentTimeMillis() - l.getTime();
@@ -412,11 +416,12 @@ final class Updater {
             if (f != null) l = f;
         }
         if (l != null) {
+            double lat = Math.round(l.getLatitude() * 1000) / 1000.0, lon = Math.round(l.getLongitude() * 1000) / 1000.0;
             SharedPreferences.Editor e = prefs.edit();
-            Prefs.putDouble(e, "locLat", l.getLatitude());
-            Prefs.putDouble(e, "locLon", l.getLongitude());
+            Prefs.putDouble(e, "locLat", lat);
+            Prefs.putDouble(e, "locLon", lon);
             e.putLong("locTime", l.getTime()).apply();
-            return new double[]{l.getLatitude(), l.getLongitude()};
+            return new double[]{lat, lon};
         }
         if (prefs.hasLoc()) return new double[]{prefs.locLat(), prefs.locLon()};
         return null;

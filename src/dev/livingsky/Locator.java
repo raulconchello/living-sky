@@ -21,7 +21,7 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicReference;
 
-/** Coarse location (platform LocationManager, fused provider) and the place name for the location line. */
+/** Location (platform LocationManager, fused provider; approximate unless precise is allowed) and the place name for the location line. */
 final class Locator {
     private Locator() {}
 
