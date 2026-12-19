@@ -15,37 +15,81 @@
   "Alps on Foehn days (Mangfall Mountains and the high chain beyond)"
  ],
  "daylight": {
-  "palette": "alpine",
-  "hero": [
-   198,
-   268
-  ],
-  "heroColor": "#94563f",
-  "heroTopColor": "#7f4c40",
-  "accents": [
-   {
-    "box": [
-     238,
-     58,
-     268,
-     79
-    ],
-    "color": "#5aa58c",
-    "k": 1,
-    "l": 0.06
-   },
-   {
-    "box": [
-     168,
-     58,
-     196,
-     82
-    ],
-    "color": "#6a9c8a",
-    "k": 0.7,
-    "l": 0
-   }
-  ],
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "munich_day.svg is painted in full colour (tools/daypaint/munich.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The landmarks keep the measured geometry; the town, the snow on the Alps and the park were redrawn from the photos in credits, with building heights, roof shapes and roof colours from OpenStreetMap. Light from the right (view south-south-east, afternoon side)."
+ },
+ "credits": [
+  {
+   "photo": "München und die Alpen bei Föhn.jpg",
+   "author": "Reinald Kirchner",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_und_die_Alpen_bei_F%C3%B6hn.jpg"
+  },
+  {
+   "photo": "2014-06-06 Frauenkirche mit Alpen, vom Olympiaberg 1601.jpg",
+   "author": "Tobias Klenze",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2014-06-06_Frauenkirche_mit_Alpen,_vom_Olympiaberg_1601.jpg"
+  },
+  {
+   "photo": "Blick vom Olympiaberg auf die Frauentürme.jpg",
+   "author": "Amrei-Marie",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blick_vom_Olympiaberg_auf_die_Frauent%C3%BCrme.jpg"
+  },
+  {
+   "photo": "Munich Panorama.jpg",
+   "author": "designerpoint",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Munich_Panorama.jpg"
+  },
+  {
+   "photo": "München - Olympiaberg (2).jpg",
+   "author": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Olympiaberg_(2).jpg"
+  },
+  {
+   "photo": "Frauenkirche Munich, March 2018.jpg",
+   "author": "Martin Falbisoner",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich,_March_2018.jpg"
+  },
+  {
+   "photo": "2019-11-16, Türme, Münchner Frauenkirche, IMG 7470 edit Christoph Braun.JPG",
+   "author": "Christoph Braun",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:2019-11-16,_T%C3%BCrme,_M%C3%BCnchner_Frauenkirche,_IMG_7470_edit_Christoph_Braun.JPG"
+  },
+  {
+   "photo": "Frauenkirche München as seen from St. Peter.jpg",
+   "author": "Chris 73",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Frauenkirche_M%C3%BCnchen_as_seen_from_St._Peter.jpg"
+  },
+  {
+   "photo": "Frauenkirche & New Town Hall 20150830.jpg",
+   "author": "Suicasmo",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Frauenkirche_%26_New_Town_Hall_20150830.jpg"
+  },
+  {
+   "photo": "20230304 St. Peter church Munich.jpg",
+   "author": "Flocci Nivis",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20230304_St._Peter_church_Munich.jpg"
+  },
+  {
+   "photo": "Alter Peter-03-Panorama.jpg",
+   "author": "Muck",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alter_Peter-03-Panorama.jpg"
+  },
+  {
+   "photo": "Blick auf Münchner Türme - Richtung Frauenkirche - 02.jpg",
+   "author": "Amrei-Marie",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blick_auf_M%C3%BCnchner_T%C3%BCrme_-_Richtung_Frauenkirche_-_02.jpg"
+  }
+ ]
 }

@@ -6,7 +6,7 @@
  "lon": 2.7932,
  "radius_km": 2.5,
  "label": "Blanes",
- "view": "From S'Abanell beach looking north-east: Sa Palomera, the rock that marks the start of the Costa Brava, with the Portal de la Costa Brava arch on its sandy isthmus; behind it the old town with the Gothic bell tower of Santa Maria and the Turo de Sant Joan rising to the Castell de Sant Joan keep and hermitage; the Mediterranean in front with a sea glint, the S'Abanell promenade (umbrella pines, palms, apartment blocks) on the left. Heights to scale per layer as for a viewer about 460 m from the rock (rock 1.4 dp/m, town 0.65 dp/m, hill 0.40 dp/m); hill outline from an EU-DEM panorama, horizontal spacing compressed to fit the hero zone. The port breakwater and the Marimurtra cliffs (cypresses, Templet de Linne) lie further right, behind the rain column.",
+ "view": "From S'Abanell beach looking north-east: Sa Palomera, the rock that marks the start of the Costa Brava, with the Portal de la Costa Brava arch on its sandy isthmus; behind it the old town with the Gothic bell tower of Santa Maria and the Turo de Sant Joan rising to the Castell de Sant Joan keep and hermitage; the Mediterranean in front, the S'Abanell promenade (umbrella pines, palms, apartment blocks) on the left. Heights to scale per layer as for a viewer about 460 m from the rock (rock 1.4 dp/m, town 0.65 dp/m, hill 0.40 dp/m); hill outline from an EU-DEM panorama, horizontal spacing compressed to fit the hero zone. The port breakwater and the Marimurtra cliffs (cypresses, Templet de Linne) lie further right, behind the rain column.",
  "landmarks": [
   "Sa Palomera (20.8 m, with its flagpole)",
   "Portal de la Costa Brava (Antoni Rossello, 2002, ~9 m)",
@@ -18,18 +18,123 @@
   "Jardi Botanic Marimurtra cliffs and Templet de Linne (behind the rain column)"
  ],
  "daylight": {
-  "palette": "med",
-  "hero": [
-   168,
-   268
-  ],
-  "heroColor": "#a8927a",
-  "water": [
-   -5,
-   139,
-   385,
-   150
-  ],
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "blanes_day.svg is painted in full colour (tools/daypaint/blanes.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). Sa Palomera, the Turó de Sant Joan, Santa Maria and S'Abanell were redrawn from the photos in credits. Light from the right (view north-east, sun behind-right all day), so no sea glint."
+ },
+ "credits": [
+  {
+   "photo": "Blanes desde s'Abanell - panoramio.jpg",
+   "author": "Gui Gon Se",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blanes_desde_s%27Abanell_-_panoramio.jpg"
+  },
+  {
+   "photo": "Blanes panoràmica.jpg",
+   "author": "Josep Renalias",
+   "licence": "CC BY-SA 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Blanes_panor%C3%A0mica.jpg"
+  },
+  {
+   "photo": "Costa Brava - Blanes - ICE Photocompilation Viewing from SSW to North.jpg",
+   "author": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Costa_Brava_-_Blanes_-_ICE_Photocompilation_Viewing_from_SSW_to_North.jpg"
+  },
+  {
+   "photo": "Blanes Strand.JPG",
+   "author": "Corradox",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blanes_Strand.JPG"
+  },
+  {
+   "photo": "Sa Palomera Blanes 01.jpg",
+   "author": "Brunnaiz",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sa_Palomera_Blanes_01.jpg"
+  },
+  {
+   "photo": "Platja de S'Abanell.JPG",
+   "author": "Àlex",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Platja_de_S%27Abanell.JPG"
+  },
+  {
+   "photo": "Blanes - Passeig de s'Abanell - View SSW.jpg",
+   "author": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blanes_-_Passeig_de_s%27Abanell_-_View_SSW.jpg"
+  },
+  {
+   "photo": "Blanes - 5149502157.jpg",
+   "author": "Richard Clifford",
+   "licence": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blanes_-_5149502157.jpg"
+  },
+  {
+   "photo": "Бланес - panoramio (1).jpg",
+   "author": "Дмитрий Мозжухин",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BB%D0%B0%D0%BD%D0%B5%D1%81_-_panoramio_(1).jpg"
+  },
+  {
+   "photo": "Castellsantjoan.jpg",
+   "author": "Joanut",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Castellsantjoan.jpg"
+  },
+  {
+   "photo": "Sant Joan de Blanes 1.jpg",
+   "author": "Josep Maria Viñolas Esteva",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sant_Joan_de_Blanes_1.jpg"
+  },
+  {
+   "photo": "Ermita de Sant Joan.JPG",
+   "author": "Josep Renalias",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ermita_de_Sant_Joan.JPG"
+  },
+  {
+   "photo": "Iglesia de Santa Maria-Blanes.jpg",
+   "author": "Alberto-g-rovi",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Maria-Blanes.jpg"
+  },
+  {
+   "photo": "CARSA003.JPG",
+   "author": "JordiCarcellerComas",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:CARSA003.JPG"
+  },
+  {
+   "photo": "Blanes - Monument de Sa Palomera.JPG",
+   "author": "Josep Renalias",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blanes_-_Monument_de_Sa_Palomera.JPG"
+  },
+  {
+   "photo": "Sa Palomera-Blanes (2).jpg",
+   "author": "Alberto-g-rovi",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sa_Palomera-Blanes_(2).jpg"
+  },
+  {
+   "photo": "Blanes (2008) 03.JPG",
+   "author": "Go-2-nice-places",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blanes_(2008)_03.JPG"
+  },
+  {
+   "photo": "Platja de Blanes 02.JPG",
+   "author": "Àlex",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Platja_de_Blanes_02.JPG"
+  },
+  {
+   "photo": "Playa de Blanes (3).jpg",
+   "author": "Alberto-g-rovi",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Playa_de_Blanes_(3).jpg"
+  }
+ ]
 }

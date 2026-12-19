@@ -18,12 +18,129 @@
   "Kriegsberg vineyards"
  ],
  "daylight": {
-  "palette": "alpine",
-  "hero": [
-   168,
-   268
-  ],
-  "heroColor": "#bdb8ae",
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "stuttgart_day.svg is painted in full colour (tools/daypaint/stuttgart.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The TV tower, the landmarks, the city floor and the Bopser and Kriegsberg slopes were redrawn from the photos in credits; building heights, roofs and colours from OpenStreetMap. Light from the right (view east, sun to the south)."
+ },
+ "credits": [
+  {
+   "photo": "S23Birkenkopf03.jpg",
+   "author": "Ziegler175",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:S23Birkenkopf03.jpg"
+  },
+  {
+   "photo": "S23Birkenkopf04.jpg",
+   "author": "Ziegler175",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:S23Birkenkopf04.jpg"
+  },
+  {
+   "photo": "Stuttgart View from Birkenkopf.jpg",
+   "author": "Jorge1767",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Stuttgart_View_from_Birkenkopf.jpg"
+  },
+  {
+   "photo": "Stuttgart - Birkenkopf - 2.jpg",
+   "author": "imehling",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Stuttgart_-_Birkenkopf_-_2.jpg"
+  },
+  {
+   "photo": "Stuttgart Panorama 2007.jpg",
+   "author": "Roger Kreja, Stuttgart",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Panorama_2007.jpg"
+  },
+  {
+   "photo": "2008-05-14-Fernsehturm-Stuttgart.jpg",
+   "author": "Gunnar Klack",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2008-05-14-Fernsehturm-Stuttgart.jpg"
+  },
+  {
+   "photo": "Stuttgart TV Tower 10102010.JPG",
+   "author": "Zonk43",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Stuttgart_TV_Tower_10102010.JPG"
+  },
+  {
+   "photo": "Fernsehturm Stuttgart Summer 2013 01.jpg",
+   "author": "Julian Herzog",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fernsehturm_Stuttgart_Summer_2013_01.jpg"
+  },
+  {
+   "photo": "Fernmeldeturm Frauenkopf.JPG",
+   "author": "Wladyslaw (Taxiarchos228 at de.wikipedia)",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fernmeldeturm_Frauenkopf.JPG"
+  },
+  {
+   "photo": "Fernmeldeturm Stuttgart.jpg",
+   "author": "Thomas Wolf",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fernmeldeturm_Stuttgart.jpg"
+  },
+  {
+   "photo": "Bahnhofsturm Stuttgart 2010.JPG",
+   "author": "Felix König",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bahnhofsturm_Stuttgart_2010.JPG"
+  },
+  {
+   "photo": "Bonatzbau Stuttgart.jpg",
+   "author": "MSeses",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bonatzbau_Stuttgart.jpg"
+  },
+  {
+   "photo": "Neues Schloss Stuttgart 1.jpg",
+   "author": "Jo N from Singapore",
+   "licence": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Stuttgart_1.jpg"
+  },
+  {
+   "photo": "Stiftskirche from a distance.jpg",
+   "author": "Yingjie Wu",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Stiftskirche_from_a_distance.jpg"
+  },
+  {
+   "photo": "Stiftskirche Stuttgart 2010.jpg",
+   "author": "Felix Koenig",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Stiftskirche_Stuttgart_2010.jpg"
+  },
+  {
+   "photo": "Rathaus Stuttgart Gesamtansicht.jpg",
+   "author": "MargitSimon",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rathaus_Stuttgart_Gesamtansicht.jpg"
+  },
+  {
+   "photo": "Rathaus Stuttgart Uhrturm.jpg",
+   "author": "MargitSimon",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rathaus_Stuttgart_Uhrturm.jpg"
+  },
+  {
+   "photo": "Stuttgart - Tagblatt-Turm (1).jpg",
+   "author": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Stuttgart_-_Tagblatt-Turm_(1).jpg"
+  },
+  {
+   "photo": "Kriegsberg.jpg",
+   "author": "Ikar.us",
+   "licence": "CC BY 3.0 de",
+   "url": "https://commons.wikimedia.org/wiki/File:Kriegsberg.jpg"
+  },
+  {
+   "photo": "Stuttgart-Mitte.jpg",
+   "author": "MSeses",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Stuttgart-Mitte.jpg"
+  }
+ ]
 }

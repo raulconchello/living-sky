@@ -6,9 +6,9 @@
  "lon": -0.004,
  "radius_km": 4,
  "label": "Fórnoles",
- "view": "From the pine and olive hillside west-north-west of the village (40.8995 N, 0.0205 W, about 720 m, above the TE-V-3004 approach road from Valjunquera), looking ESE across the barranco at Fórnoles on its ridge, 1.5 km away. The church of Santa María la Mayor stands at the north end of the village. Its 18th-century Baroque bell tower rises at the south-west corner of the Gothic hall church, whose west front (low mixtilinear crown) and north side face us, with the polygonal apse on the left. The houses climb the crest to the right towards the castle hill, which is hidden behind the rain column. The north spur drops to the left into the Barranco de les Canals. Olive terraces with dry-stone walls step down the flank, and Aleppo pine woods cover our side of the valley and the hills beyond. On the horizon, 23 to 33 km away, is the serrated wall of the Ports de Beceite (Mont Caro almost straight behind the tower, then Penyagalera and the Tossal dels Tres Reis). Village and church are drawn at 1 m = 1.28 dp, with house spacing along the crest compressed about 2:1. The terrain is ray-cast from SRTM 1-arcsecond data at 8 dp per degree horizontally. Its vertical gain rises from about 10 dp per degree under the clock text to about 20 behind the hero, and the local relief of the Ports is doubled, so the Ports are at about half their telephoto height and the tower stays the hero. HERO_SCALE=1: the tower is 52.5 dp tall from its base (y 119.9) to the top of the cross.",
+ "view": "From the pine and olive hillside west-north-west of the village (40.8995 N, 0.0205 W, about 720 m, above the TE-V-3004 approach road from Valjunquera), looking ESE across the barranco at Fórnoles on its ridge, 1.5 km away. The church of Santa María la Mayor stands at the north end of the village. Its 18th-century Baroque bell tower rises at the south-west corner of the Gothic hall church, whose west front (low mixtilinear crown) and north side face us, with the polygonal apse on the left. The houses climb the crest to the right towards the castle hill, which is hidden behind the rain column. The north spur drops to the left into the Barranco de les Canals. Olive terraces with dry-stone walls step down the flank, and Aleppo pine woods cover our side of the valley and the hills beyond. On the horizon, 23 to 33 km away, is the serrated wall of the Ports de Beceite (Mont Caro almost straight behind the tower, then Penyagalera and the Tossal dels Tres Reis). Village and church are drawn at 1 m = 1.28 dp, with house spacing along the crest compressed about 2:1. The terrain is ray-cast from SRTM 1-arcsecond data at 8 dp per degree horizontally. Its vertical gain rises from about 10 dp per degree under the clock text to about 20 behind the hero, and the local relief of the Ports is doubled, so the Ports are at about half their telephoto height and the tower stays the hero. HERO_SCALE=1: the tower is 55.7 dp tall from its base (y 119.9) to the top of the cross.",
  "landmarks": [
-  "Bell tower of the Iglesia de Santa María la Mayor (18th-century Baroque, restored in 2017; about 30 m per local sources, about 40 m to the cross by photo proportions): square lower body, square middle body with concave corners, belfry, octagonal top, low copper cap with ball, iron cross and weathervane",
+  "Bell tower of the Iglesia de Santa María la Mayor (18th-century Baroque, restored in 2017; about 30 m per local sources, about 40 m to the cross by photo proportions): square lower body, square middle body with concave corners, belfry, octagonal top, tall tapering stone spire with ball, iron cross and weathercock",
   "Iglesia de Santa María la Mayor: Gothic hall church with three naves, polygonal apse and a Baroque mixtilinear west front",
   "Village of Fórnoles on its ridge (706 to 720 m), houses with low Arab-tile roofs climbing towards the castle ruins",
   "Olive terraces with dry-stone walls on the flank and the north spur",
@@ -16,12 +16,75 @@
   "Ports de Beceite on the horizon (Mont Caro 1441 m, Penyagalera, Tossal dels Tres Reis; 23 to 33 km)"
  ],
  "daylight": {
-  "palette": "med",
-  "hero": [
-   168,
-   268
-  ],
-  "heroColor": "#c4a27a",
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "fornoles_day.svg is painted in full colour (tools/daypaint/fornoles.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The village, the church and the terraces were redrawn from the photos in credits; the tower ends in a stone spire, as the photos show, not a low dome. Light from the right (view east-south-east)."
+ },
+ "credits": [
+  {
+   "photo": "FORNOLS DE MATARRANYA.JPG",
+   "author": "Asun",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:FORNOLS_DE_MATARRANYA.JPG"
+  },
+  {
+   "photo": "Foto de mussol33.jpg",
+   "author": "Mussol33",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Foto_de_mussol33.jpg"
+  },
+  {
+   "photo": "Fórnoles, Teruel.jpg",
+   "author": "Juan Emilio Prades Bel",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:F%C3%B3rnoles,_Teruel.jpg"
+  },
+  {
+   "photo": "Municipio de Fórnoles, comarca Matarraña, Teruel.jpg",
+   "author": "Juan Emilio Prades Bel",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Municipio_de_F%C3%B3rnoles,_comarca_Matarra%C3%B1a,_Teruel.jpg"
+  },
+  {
+   "photo": "Panorámica urbana de Fórnoles (Teruel).jpg",
+   "author": "Juan Emilio Prades Bel",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_urbana_de_F%C3%B3rnoles_(Teruel).jpg"
+  },
+  {
+   "photo": "Panorámica urbana de Fórnoles o Fórnols de Matarraña, Teruel.jpg",
+   "author": "Juan Emilio Prades Bel",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_urbana_de_F%C3%B3rnoles_o_F%C3%B3rnols_de_Matarra%C3%B1a,_Teruel.jpg"
+  },
+  {
+   "photo": "Plaza Mayor de Fórnoles (Matarraña, Teruel).jpg",
+   "author": "Juan Emilio Prades Bel",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_F%C3%B3rnoles_(Matarra%C3%B1a,_Teruel).jpg"
+  },
+  {
+   "photo": "Comarca Matarraña, Teruel.jpg",
+   "author": "Juan Emilio Prades Bel",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Comarca_Matarra%C3%B1a,_Teruel.jpg"
+  },
+  {
+   "photo": "Comarca del Matarraña (Teruel).jpg",
+   "author": "Juan Emilio Prades Bel",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Comarca_del_Matarra%C3%B1a_(Teruel).jpg"
+  },
+  {
+   "photo": "PortsBeseit2.jpg",
+   "author": "Mikipons",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:PortsBeseit2.jpg"
+  },
+  {
+   "photo": "El Caro vist de Mas de Barberans P1070673.JPG",
+   "author": "Pere López",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:El_Caro_vist_de_Mas_de_Barberans_P1070673.JPG"
+  }
+ ]
 }

@@ -18,12 +18,189 @@
   "Montserrat, Sant Jeroni (1,236 m)"
  ],
  "daylight": {
-  "palette": "med",
-  "hero": [
-   168,
-   268
-  ],
-  "heroColor": "#e4dccb",
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "terrassa_day.svg is painted in full colour (tools/daypaint/terrassa.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The Masia Freixa, La Mola, the landmarks and the town were painted from the photos in credits; building levels and chimney heights from OpenStreetMap. Light from the left (afternoon sun behind the viewer, to the south-west)."
+ },
+ "credits": [
+  {
+   "photo": "14 Masia Freixa, parc de Sant Jordi (Terrassa).jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:14_Masia_Freixa,_parc_de_Sant_Jordi_(Terrassa).jpg"
+  },
+  {
+   "photo": "Masia Freixa (2).jpg",
+   "author": "Canaan",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Masia_Freixa_(2).jpg"
+  },
+  {
+   "photo": "Masia Freixa (1).jpg",
+   "author": "Canaan",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Masia_Freixa_(1).jpg"
+  },
+  {
+   "photo": "Masia Freixa (3).jpg",
+   "author": "Canaan",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Masia_Freixa_(3).jpg"
+  },
+  {
+   "photo": "Masia Freixa 01.jpg",
+   "author": "Luistxo",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Masia_Freixa_01.jpg"
+  },
+  {
+   "photo": "Masia Freixa 03.jpg",
+   "author": "Luistxo",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Masia_Freixa_03.jpg"
+  },
+  {
+   "photo": "010 Masia Freixa (Terrassa).jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:010_Masia_Freixa_(Terrassa).jpg"
+  },
+  {
+   "photo": "033 Masia Freixa (Terrassa), porxo.jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:033_Masia_Freixa_(Terrassa),_porxo.jpg"
+  },
+  {
+   "photo": "105 Terrassa i Sant Llorenç del Munt, des del terrat de la casa Baltasar Gorina.jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:105_Terrassa_i_Sant_Lloren%C3%A7_del_Munt,_des_del_terrat_de_la_casa_Baltasar_Gorina.jpg"
+  },
+  {
+   "photo": "125 Teulades i les xemeneies de l'Anònima i del vapor Aymerich des del c. Galileu (Terrassa).jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:125_Teulades_i_les_xemeneies_de_l%27An%C3%B2nima_i_del_vapor_Aymerich_des_del_c._Galileu_(Terrassa).jpg"
+  },
+  {
+   "photo": "Terrassa NORD 001 - panoramio.jpg",
+   "author": "Gui Gon Se",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Terrassa_NORD_001_-_panoramio.jpg"
+  },
+  {
+   "photo": "Terrassa NORD 002 - panoramio.jpg",
+   "author": "Gui Gon Se",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Terrassa_NORD_002_-_panoramio.jpg"
+  },
+  {
+   "photo": "Terrassa panoramic (cropped).jpg",
+   "author": "Xvazquez",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Terrassa_panoramic_(cropped).jpg"
+  },
+  {
+   "photo": "Terrassa panoramic.jpg",
+   "author": "Xvazquez",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Terrassa_panoramic.jpg"
+  },
+  {
+   "photo": "100 La torre del Palau (Terrassa), des del terrat de la casa Baltasar Gorina.jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:100_La_torre_del_Palau_(Terrassa),_des_del_terrat_de_la_casa_Baltasar_Gorina.jpg"
+  },
+  {
+   "photo": "Vista frontal de la Torre del Palau, Terrassa.jpg",
+   "author": "Magnificus",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vista_frontal_de_la_Torre_del_Palau,_Terrassa.jpg"
+  },
+  {
+   "photo": "003 Vapor Aymerich, Amat i Jover (mNACTEC).jpg",
+   "author": "Enfo",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:003_Vapor_Aymerich,_Amat_i_Jover_(mNACTEC).jpg"
+  },
+  {
+   "photo": "047 Vapor Aymerich, Amat i Jover (mNACTEC).jpg",
+   "author": "Enfo",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:047_Vapor_Aymerich,_Amat_i_Jover_(mNACTEC).jpg"
+  },
+  {
+   "photo": "089 Vapor Aymerich, Amat i Jover (Terrassa).jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:089_Vapor_Aymerich,_Amat_i_Jover_(Terrassa).jpg"
+  },
+  {
+   "photo": "101 Vapor Aymerich, Amat i Jover (Terrassa).jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:101_Vapor_Aymerich,_Amat_i_Jover_(Terrassa).jpg"
+  },
+  {
+   "photo": "235 Parc de Vallparadís, Santa Maria i Sant Llorenç del Munt de la casa Coll i Bacardí (Terrassa).JPG",
+   "author": "Enfo",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:235_Parc_de_Vallparad%C3%ADs,_Santa_Maria_i_Sant_Lloren%C3%A7_del_Munt_de_la_casa_Coll_i_Bacard%C3%AD_(Terrassa).JPG"
+  },
+  {
+   "photo": "316 Estadi Olímpic de Terrassa, el gol nord des de la zona de tribuna, amb la Mola al fons.jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:316_Estadi_Ol%C3%ADmpic_de_Terrassa,_el_gol_nord_des_de_la_zona_de_tribuna,_amb_la_Mola_al_fons.jpg"
+  },
+  {
+   "photo": "El Poblenou i la Mola - 20250126 133344.jpg",
+   "author": "Pere López Brosa",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:El_Poblenou_i_la_Mola_-_20250126_133344.jpg"
+  },
+  {
+   "photo": "La Salut de Sabadell i la Mola - P1100775.jpg",
+   "author": "Pere López Brosa",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:La_Salut_de_Sabadell_i_la_Mola_-_P1100775.jpg"
+  },
+  {
+   "photo": "266 Seu d'Ègara (Terrassa), esglésies de Sant Miquel i Santa Maria, pl. Rector Homs.jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:266_Seu_d%27%C3%88gara_(Terrassa),_esgl%C3%A9sies_de_Sant_Miquel_i_Santa_Maria,_pl._Rector_Homs.jpg"
+  },
+  {
+   "photo": "271 Seu d'Ègara (Terrassa), Sant Miquel i Santa Maria des de Sant Pere.jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:271_Seu_d%27%C3%88gara_(Terrassa),_Sant_Miquel_i_Santa_Maria_des_de_Sant_Pere.jpg"
+  },
+  {
+   "photo": "Terrassa. Seu d'Ègara 4.jpg",
+   "author": "Enrique Íñiguez Rodríguez",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Terrassa._Seu_d%27%C3%88gara_4.jpg"
+  },
+  {
+   "photo": "Terrassa. Seu d'Ègara 1.jpg",
+   "author": "Enrique Íñiguez Rodríguez",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Terrassa._Seu_d%27%C3%88gara_1.jpg"
+  },
+  {
+   "photo": "045 Parc de Sant Jordi (Terrassa).jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:045_Parc_de_Sant_Jordi_(Terrassa).jpg"
+  },
+  {
+   "photo": "001 Parc de Sant Jordi (Terrassa).jpg",
+   "author": "Enric",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:001_Parc_de_Sant_Jordi_(Terrassa).jpg"
+  }
+ ]
 }

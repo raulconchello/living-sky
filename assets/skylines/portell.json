@@ -16,12 +16,69 @@
   "Roofs of Portell in the foreground"
  ],
  "daylight": {
-  "palette": "med",
-  "hero": [
-   168,
-   268
-  ],
-  "heroColor": "#cdb08a",
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "portell_day.svg is painted in full colour (tools/daypaint/portell.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The convent keeps its measured geometry; the village, the Segarra fields and the trees were redrawn from the photos in credits. Light from the left (view south-west, east faces lit)."
+ },
+ "credits": [
+  {
+   "photo": "WLM14ES - Santuari de Sant Ramon Nonat, Segarra - MARIA ROSA FERRE (8).jpg",
+   "author": "MARIA ROSA FERRE from Vilafranca del penedes, Catalunya",
+   "licence": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_Santuari_de_Sant_Ramon_Nonat,_Segarra_-_MARIA_ROSA_FERRE_(8).jpg"
+  },
+  {
+   "photo": "Sant Ramon.JPG",
+   "author": "Josep Renalias",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sant_Ramon.JPG"
+  },
+  {
+   "photo": "San-Ramon Monestir.jpg",
+   "author": "Araceli Merino",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:San-Ramon_Monestir.jpg"
+  },
+  {
+   "photo": "Santuari de Sant Ramon Nonat (Sant Ramon) - 7.jpg",
+   "author": "Angela Llop",
+   "licence": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Santuari_de_Sant_Ramon_Nonat_(Sant_Ramon)_-_7.jpg"
+  },
+  {
+   "photo": "Sant Ramon, convent-PM 31368.jpg",
+   "author": "PMRMaeyaert",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sant_Ramon,_convent-PM_31368.jpg"
+  },
+  {
+   "photo": "WLM14ES - Santuari de Sant Ramon Nonat, Segarra - MARIA ROSA FERRE (5).jpg",
+   "author": "MARIA ROSA FERRE from Vilafranca del penedes, Catalunya",
+   "licence": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_Santuari_de_Sant_Ramon_Nonat,_Segarra_-_MARIA_ROSA_FERRE_(5).jpg"
+  },
+  {
+   "photo": "WLM14ES - Santuari de Sant Ramon Nonat, Segarra - MARIA ROSA FERRE (12).jpg",
+   "author": "MARIA ROSA FERRE from Vilafranca del penedes, Catalunya",
+   "licence": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_Santuari_de_Sant_Ramon_Nonat,_Segarra_-_MARIA_ROSA_FERRE_(12).jpg"
+  },
+  {
+   "photo": "Estructura closa de Portell (Sant Ramon) - 1.jpg",
+   "author": "Angela Llop",
+   "licence": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Estructura_closa_de_Portell_(Sant_Ramon)_-_1.jpg"
+  },
+  {
+   "photo": "Portell 2.JPG",
+   "author": "Kippelboy",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Portell_2.JPG"
+  },
+  {
+   "photo": "Paisatge d'Ivorra, camps de cereal, la Segarra, Lleida.jpg",
+   "author": "Angela Llop",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Paisatge_d%27Ivorra,_camps_de_cereal,_la_Segarra,_Lleida.jpg"
+  }
+ ]
 }

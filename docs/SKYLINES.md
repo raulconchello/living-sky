@@ -41,7 +41,8 @@ dusk fades it into a dark silhouette before the night skyline. See [`malgrat.jso
 - **Light it from the real side:** where the sun stands for that view over most of the day.
 - **Credit the photos** in the JSON: `"credits": [{"photo", "author", "licence", "url"}]`.
 - **Tools** in [`tools/daypaint/`](../tools/daypaint):
-  - `malgrat.py` is a worked example: a generator that keeps the hand-drawn landmark and rebuilds the town.
+  - `<id>.py`: one generator per painted city. Each keeps the hand-drawn landmark and rebuilds the rest; `malgrat.py`
+    is the simplest example.
   - `svgpack.py` merges shapes that share a colour into one path, so the file stays small without changing how it looks.
   - `preview.sh <id> <day.svg> <dir>` shows the new skyline on the current card and in sun, overcast, low sun and dusk.
 

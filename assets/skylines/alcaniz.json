@@ -20,12 +20,111 @@
   "Flat-topped sandstone mesas (cabezos) of the Bajo Aragón"
  ],
  "daylight": {
-  "palette": "med",
-  "hero": [
-   168,
-   268
-  ],
-  "heroColor": "#c9a77c",
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "alcaniz_day.svg is painted in full colour (tools/daypaint/alcaniz.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The Colegiata, the castle, the Carmen, the town and the river were painted from the photos in credits; building levels from OpenStreetMap. Light from behind-right (view north-east)."
+ },
+ "credits": [
+  {
+   "photo": "Alcañiz - panorámica 01.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_panor%C3%A1mica_01.jpg"
+  },
+  {
+   "photo": "Alcañiz - panorámica 08.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_panor%C3%A1mica_08.jpg"
+  },
+  {
+   "photo": "Alcañiz - panoramio (1).jpg",
+   "author": "Jorge Alonso-Lej",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_panoramio_(1).jpg"
+  },
+  {
+   "photo": "Vista general con el castillo como protagonista - Alcañiz.JPG",
+   "author": "Fqll",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vista_general_con_el_castillo_como_protagonista_-_Alca%C3%B1iz.JPG"
+  },
+  {
+   "photo": "Parador de Alcañiz 1b.jpg",
+   "author": "Paradores",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Parador_de_Alca%C3%B1iz_1b.jpg"
+  },
+  {
+   "photo": "Alcañiz - panorámica 03.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_panor%C3%A1mica_03.jpg"
+  },
+  {
+   "photo": "Alcañiz - panorámica 06.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_panor%C3%A1mica_06.jpg"
+  },
+  {
+   "photo": "Alcañiz - panorámica 07.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_panor%C3%A1mica_07.jpg"
+  },
+  {
+   "photo": "Alcañiz - Ex Colegiata de Santa María la Mayor 01.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_Ex_Colegiata_de_Santa_Mar%C3%ADa_la_Mayor_01.jpg"
+  },
+  {
+   "photo": "Alcañiz - Ex Colegiata de Santa María la Mayor 04.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_Ex_Colegiata_de_Santa_Mar%C3%ADa_la_Mayor_04.jpg"
+  },
+  {
+   "photo": "Alcañiz - Ex Colegiata de Santa María la Mayor 15.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_Ex_Colegiata_de_Santa_Mar%C3%ADa_la_Mayor_15.jpg"
+  },
+  {
+   "photo": "Alcañiz - Ex Colegiata de Santa María la Mayor 16.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_Ex_Colegiata_de_Santa_Mar%C3%ADa_la_Mayor_16.jpg"
+  },
+  {
+   "photo": "Fachada principal de la iglesia de Santa Maria la Mayor Al--cañiz.JPG",
+   "author": "Fqll",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fachada_principal_de_la_iglesia_de_Santa_Maria_la_Mayor_Al--ca%C3%B1iz.JPG"
+  },
+  {
+   "photo": "VistDeAlcañiz2.jpg",
+   "author": "Rowanwindwhistler",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:VistDeAlca%C3%B1iz2.jpg"
+  },
+  {
+   "photo": "Alcañiz - Iglesia del Carmen 1.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_Iglesia_del_Carmen_1.jpg"
+  },
+  {
+   "photo": "Alcañiz - Iglesia del Carmen 4.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alca%C3%B1iz_-_Iglesia_del_Carmen_4.jpg"
+  },
+  {
+   "photo": "100 - Esglesia del Carme.JPG",
+   "author": "Conxita",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:100_-_Esglesia_del_Carme.JPG"
+  }
+ ]
 }

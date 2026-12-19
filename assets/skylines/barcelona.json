@@ -19,111 +19,123 @@
   "Mediterranean sea glint"
  ],
  "daylight": {
-  "palette": "med",
-  "hero": [
-   192,
-   246
-  ],
-  "heroColor": "#c9b08a",
-  "heroTopColor": "#dccaa6",
-  "water": [
-   -5,
-   138.5,
-   385,
-   162
-  ],
-  "accents": [
-   {
-    "box": [
-     249,
-     82,
-     265,
-     134
-    ],
-    "color": "#5d8cc4",
-    "k": 0.95,
-    "l": 0.05
-   },
-   {
-    "box": [
-     87,
-     105,
-     105,
-     131
-    ],
-    "color": "#6fa3a0",
-    "k": 0.6,
-    "l": 0.03
-   },
-   {
-    "box": [
-     46.5,
-     100,
-     58.5,
-     140
-    ],
-    "color": "#d8c8a8",
-    "k": 0.5,
-    "l": 0.04
-   },
-   {
-    "box": [
-     -5,
-     112,
-     46,
-     140
-    ],
-    "color": "#6d8455",
-    "k": 0.45,
-    "l": 0
-   },
-   {
-    "box": [
-     143,
-     82,
-     169,
-     116
-    ],
-    "color": "#9aa6b8",
-    "k": 0.5,
-    "l": 0
-   },
-   {
-    "box": [
-     189,
-     127,
-     248,
-     160
-    ],
-    "color": "#b8714c",
-    "k": 0.55,
-    "l": 0
-   }
-  ],
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords).",
-  "heroBottom": 127.5,
-  "heroModel": "towers",
-  "towers": {
-   "lit": [
-    "#d9c6a1",
-    "#e0cfae",
-    "#f6f0e3"
-   ],
-   "shade": [
-    "#786f6c",
-    "#7e7672",
-    "#ada9ad"
-   ],
-   "overcast": [
-    "#9d9486",
-    "#a39a8c",
-    "#c6c1b8"
-   ],
-   "mosaic": "#d9a95c",
-   "mosaicK": 0.6,
-   "openings": 2.6,
-   "silhouette": "#4b4d58",
-   "note": "Landmark model \"towers\" (DaylightGrade.heroTowers): the day SVG paints the Sagrada in warm greys, one flat tone per element as a depth code (nearer = darker), R - B = material (+8 old stone, 0 new stone, +18 mosaic), tones >= 120 white glazed parts. Colours: [old, new, white] stone, lit / shadow in the sun and overcast; at low sun the landmark fades into the one silhouette tone (never into the colour code)."
+  "painted": true,
+  "note": "barcelona_day.svg is painted in full colour (tools/daypaint/barcelona.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The Sagrada Família is painted in its real materials (no more 'towers' grade model); the Eixample (heights from OpenStreetMap), Montjuïc and the waterfront were redrawn from the photos in credits. Light from behind-left (view north-west)."
+ },
+ "credits": [
+  {
+   "photo": "Fachada de la Sagrada Familia - 2026 - a.jpg",
+   "author": "ProtoplasmaKid",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"
+  },
+  {
+   "photo": "Sagrada Família construction april 2026 01.jpg",
+   "author": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sagrada_Fam%C3%ADlia_construction_april_2026_01.jpg"
+  },
+  {
+   "photo": "Sagrada Família exterior Barcelona 2026.jpg",
+   "author": "Wikipsico43",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sagrada_Fam%C3%ADlia_exterior_Barcelona_2026.jpg"
+  },
+  {
+   "photo": "Sagrada Familia back side.jpg",
+   "author": "Blablabalooo",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_back_side.jpg"
+  },
+  {
+   "photo": "SF Cruz Jesús.jpg",
+   "author": "Canaan",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SF_Cruz_Jes%C3%BAs.jpg"
+  },
+  {
+   "photo": "L06 193 Sagrada Família, Torres.jpg",
+   "author": "Falk2",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:L06_193_Sagrada_Fam%C3%ADlia,_Torres.jpg"
+  },
+  {
+   "photo": "Torre AgBar y Sagrada Familia.jpg",
+   "author": "Elemaki",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Torre_AgBar_y_Sagrada_Familia.jpg"
+  },
+  {
+   "photo": "Barcelona rooftops.jpg",
+   "author": "Jvhertum",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Barcelona_rooftops.jpg"
+  },
+  {
+   "photo": "Barcelona rooftops 3.jpg",
+   "author": "Jvhertum",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Barcelona_rooftops_3.jpg"
+  },
+  {
+   "photo": "Platja de la Barceloneta (Barcelona) - 3.jpg",
+   "author": "MARIA ROSA FERRE ✿",
+   "licence": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Platja_de_la_Barceloneta_%28Barcelona%29_-_3.jpg"
+  },
+  {
+   "photo": "Port Vell, Barcelona, Spain - Jan 2007.jpg",
+   "author": "Diliff",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Port_Vell%2C_Barcelona%2C_Spain_-_Jan_2007.jpg"
+  },
+  {
+   "photo": "Barcelona Montjuic Castle 02.jpg",
+   "author": "Ad Meskens",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Barcelona_Montjuic_Castle_02.jpg"
+  },
+  {
+   "photo": "Barcelona Christopher Columbus Monument detail 18.jpg",
+   "author": "Ad Meskens",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Barcelona_Christopher_Columbus_Monument_detail_18.jpg"
+  },
+  {
+   "photo": "Barcelona - Torre Glòries.jpg",
+   "author": "Fred Romero",
+   "licence": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Torre_Gl%C3%B2ries.jpg"
+  },
+  {
+   "photo": "Barcelona - Torre Agbar 01.jpg",
+   "author": "Zarateman",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Torre_Agbar_01.jpg"
+  },
+  {
+   "photo": "Torre AGBAR vista general.jpg",
+   "author": "Poniol60 (uploader; no author given on Commons)",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Torre_AGBAR_vista_general.jpg"
+  },
+  {
+   "photo": "Passeig de Gràcia 43.jpg",
+   "author": "Xavier Badia Castellà",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Passeig_de_Gr%C3%A0cia_43.jpg"
+  },
+  {
+   "photo": "Casa Batlló 01.jpg",
+   "author": "Bernard Gagnon",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Casa_Batll%C3%B3_01.jpg"
+  },
+  {
+   "photo": "Tibidabo de barcelona.jpg",
+   "author": "Medol",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tibidabo_de_barcelona.jpg"
   }
- }
+ ]
 }

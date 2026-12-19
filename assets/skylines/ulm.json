@@ -18,18 +18,87 @@
   "Danube"
  ],
  "daylight": {
-  "palette": "alpine",
-  "hero": [
-   186,
-   268
-  ],
-  "heroColor": "#c8c0b0",
-  "water": [
-   -5,
-   138.5,
-   385,
-   162
-  ],
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "ulm_day.svg is painted in full colour (tools/daypaint/ulm.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The Minster, the Metzgerturm, the Fischerviertel houses and the Danube front were redrawn from the photos in credits; heights and roof colours from OpenStreetMap. Light from the left and front (view north-west)."
+ },
+ "credits": [
+  {
+   "photo": "Metzgerturm April 2011.JPG",
+   "author": "Unterillertaler",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Metzgerturm_April_2011.JPG"
+  },
+  {
+   "photo": "Ulm - 51731749269.jpg",
+   "author": "Jorge Franganillo",
+   "licence": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulm_-_51731749269.jpg"
+  },
+  {
+   "photo": "Ulm - Stadtkulisse Ulm mit Donau.jpg",
+   "author": "Franzfoto",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulm_-_Stadtkulisse_Ulm_mit_Donau.jpg"
+  },
+  {
+   "photo": "Ulm, stadszicht en de Donau rivier vanaf het Insel met Ulmer Münster Dm en Metzgerturm Dm IMG 0277 2025-08-31 10.21.jpg",
+   "author": "Michielverbeek",
+   "licence": "CC BY-SA 3.0 de",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulm,_stadszicht_en_de_Donau_rivier_vanaf_het_Insel_met_Ulmer_M%C3%BCnster_Dm_en_Metzgerturm_Dm_IMG_0277_2025-08-31_10.21.jpg"
+  },
+  {
+   "photo": "Ulm, stadszicht vanaf het Insel met Ulmer Münster Dm en Metzgerturm Dm IMG 0272 2025-08-31 10.18.jpg",
+   "author": "Michielverbeek",
+   "licence": "CC BY-SA 3.0 de",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulm,_stadszicht_vanaf_het_Insel_met_Ulmer_M%C3%BCnster_Dm_en_Metzgerturm_Dm_IMG_0272_2025-08-31_10.18.jpg"
+  },
+  {
+   "photo": "Ulmer Münster von Südosten.jpg",
+   "author": "Looniverse",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulmer_M%C3%BCnster_von_S%C3%BCdosten.jpg"
+  },
+  {
+   "photo": "Ulm-Muenster-20140719-1446.jpg",
+   "author": "Karle3",
+   "licence": "CC BY-SA 3.0 de",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulm-Muenster-20140719-1446.jpg"
+  },
+  {
+   "photo": "Blick über die Donau zum Münster - panoramio.jpg",
+   "author": "Richard Mayer",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_die_Donau_zum_M%C3%BCnster_-_panoramio.jpg"
+  },
+  {
+   "photo": "20210616 Ulm Minster.jpg",
+   "author": "Flocci Nivis",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20210616_Ulm_Minster.jpg"
+  },
+  {
+   "photo": "Ulm church.jpg",
+   "author": "El bizarro (Wikivoyage shared)",
+   "licence": "CC BY-SA 1.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulm_church.jpg"
+  },
+  {
+   "photo": "Ulm-Minster--North-2010.jpg",
+   "author": "Jürgen Kehrberger",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulm-Minster--North-2010.jpg"
+  },
+  {
+   "photo": "Ulm, de Ulmer Münster Dm en de Metzgerturm Dm vanaf de Sandstrasse in Neu Ulm IMG 0319 2025-08-31 11.37.jpg",
+   "author": "Michielverbeek",
+   "licence": "CC BY-SA 3.0 de",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulm,_de_Ulmer_M%C3%BCnster_Dm_en_de_Metzgerturm_Dm_vanaf_de_Sandstrasse_in_Neu_Ulm_IMG_0319_2025-08-31_11.37.jpg"
+  },
+  {
+   "photo": "20221016 Metzgerturm Ulm.jpg",
+   "author": "Flocci Nivis",
+   "licence": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20221016_Metzgerturm_Ulm.jpg"
+  }
+ ]
 }

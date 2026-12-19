@@ -24,10 +24,11 @@ magick "$ROOT/docs/img/skylines.png" -crop 522x265+$cx+$cy +repage -resize 1044x
 S=2.7517   # px per dp at 1044 px wide
 rsvg-convert -w 1044 -h 529 "$SVG" -o "$T/new_raw.png"
 # the skyline area: under the text block on the left, the whole height between the text and the timeline, down to
-# the daily forecast strip (x < 270 dp, y < 149 dp)
+# the daily forecast strip (x < 270 dp, y < 149 dp). TALL_X=<dp> moves the left edge of the full-height part (default
+# 160) for a landmark that reaches under the temperature text.
 px() { python3 -c "print(round($1*$S))"; }
 magick -size 1044x530 xc:none -fill white \
-  -draw "rectangle 0,$(px 108) $(px 270),$(px 149)" -draw "rectangle $(px 160),$(px 18) $(px 270),$(px 149)" "$T/mask.png"
+  -draw "rectangle 0,$(px 108) $(px 270),$(px 149)" -draw "rectangle $(px ${TALL_X:-160}),$(px 18) $(px 270),$(px 149)" "$T/mask.png"
 lab() { magick "$1" -gravity northeast -fill white -undercolor '#000000a0' -font "$FONT" -pointsize 24 -annotate +30+10 " $2 " "$3"; }
 
 # ---- the app's light on it (sunny is also what goes into the after image)
