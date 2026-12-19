@@ -18,42 +18,81 @@
   "Mediterranean (Platja del Centre)"
  ],
  "daylight": {
-  "palette": "med",
-  "hero": [
-   154,
-   234
-  ],
-  "heroColor": "#d3b78e",
-  "water": [
-   -5,
-   139,
-   385,
-   150
-  ],
-  "accents": [
-   {
-    "box": [
-     234,
-     84,
-     385,
-     124
-    ],
-    "color": "#5f7a4e",
-    "k": 0.85,
-    "l": -0.02
-   },
-   {
-    "box": [
-     -5,
-     112,
-     154,
-     126
-    ],
-    "color": "#6d8455",
-    "k": 0.35,
-    "l": 0
-   }
-  ],
-  "note": "Daylight grade hints (proposal B): palette alpine|med|steel, hero x-range dp, colours, accent / water boxes in dp (card coords)."
- }
+  "painted": true,
+  "note": "malgrat_day.svg is painted in full colour (tools/daypaint/malgrat.py, then tools/daypaint/svgpack.py): the app does not recolour it, only overcast, low sun and dusk act on it (DaylightGrade.painted). The town was redrawn from the photos in credits."
+ },
+ "credits": [
+  {
+   "photo": "Malgrat de Mar, Barcelona, Spain - panoramio.jpg",
+   "author": "Dalibor Z. Chvatal",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malgrat_de_Mar,_Barcelona,_Spain_-_panoramio.jpg"
+  },
+  {
+   "photo": "Malgrat de Mar, pláž.jpg",
+   "author": "Aktron",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malgrat_de_Mar,_pl%C3%A1%C5%BE.jpg"
+  },
+  {
+   "photo": "Malgrat de Mar, pláž 02.jpg",
+   "author": "Aktron",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malgrat_de_Mar,_pl%C3%A1%C5%BE_02.jpg"
+  },
+  {
+   "photo": "Malgrat de Mar, pláž 03.jpg",
+   "author": "Aktron",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malgrat_de_Mar,_pl%C3%A1%C5%BE_03.jpg"
+  },
+  {
+   "photo": "Malgrat de Mar, pohled na město.jpg",
+   "author": "Aktron",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malgrat_de_Mar,_pohled_na_m%C4%9Bsto.jpg"
+  },
+  {
+   "photo": "Malgrat de Mar 03.JPG",
+   "author": "Oso Pardo",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Malgrat_de_Mar_03.JPG"
+  },
+  {
+   "photo": "Panoramica Malgrat.jpg",
+   "author": "Carlos Pino Andújar",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Panoramica_Malgrat.jpg"
+  },
+  {
+   "photo": "Panoràmica Malgrat de Mar 01.JPG",
+   "author": "Jmercader",
+   "licence": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Panor%C3%A0mica_Malgrat_de_Mar_01.JPG"
+  },
+  {
+   "photo": "Paseo maritimo-Malgrat de Mar.jpg",
+   "author": "Alberto-g-rovi",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Paseo_maritimo-Malgrat_de_Mar.jpg"
+  },
+  {
+   "photo": "Playa del centro-Malgrat de Mar.jpg",
+   "author": "Alberto-g-rovi",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Playa_del_centro-Malgrat_de_Mar.jpg"
+  },
+  {
+   "photo": "Playa del centro-Malgrat de Mar (1).jpg",
+   "author": "Alberto-g-rovi",
+   "licence": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Playa_del_centro-Malgrat_de_Mar_(1).jpg"
+  },
+  {
+   "photo": "Vista de Malgrat de Mar.jpg",
+   "author": "Herodotptlomeu",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vista_de_Malgrat_de_Mar.jpg"
+  }
+ ]
 }

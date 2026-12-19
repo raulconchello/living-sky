@@ -71,6 +71,7 @@ public final class DaylightGrade {
         public List<Accent> acc = new ArrayList<>();
         public String heroModel;                // null: the soft model above; "towers": heroTowers()
         public Towers towers;
+        public boolean painted;                 // the day SVG is already in full colour: see painted()
 
         public static Hints generic(String country) {
             Hints h = new Hints();
@@ -250,6 +251,32 @@ public final class DaylightGrade {
             px[i] = (c0 & 0xff000000) | (r << 16) | (g << 8) | bb;
         }
         if (HM != null) heroTowers(px, A, Y, HM, pw, ph, s, H.towers, w, LD, amount);
+    }
+
+    /**
+     * A painted day skyline ("daylight": {"painted": true}): the SVG already carries its materials and the sunlight,
+     * drawn from the side the sun really comes from at that place, so it is not recoloured. Only the weather and the
+     * hour act on it: overcast (w) flattens, cools and dims it, low sun warms it, and dusk (amount -> 0) fades it into
+     * a dark cool silhouette, as the grade does, before the night skyline takes over.
+     */
+    public static void painted(int[] px, int pw, int ph, double w, double amount) {
+        double warm = sm(0.95, 0.45, amount) * (1 - w);
+        double[] tint = {1 + 0.05 * warm - 0.04 * w, 1 - 0.01 * warm - 0.015 * w, 1 - 0.12 * warm + 0.03 * w};
+        double desat = 0.42 * w, flat = 0.16 * w, gain = 1 - 0.1 * w, lift = 8 * w;
+        for (int i = 0, n = pw * ph; i < n; i++) {
+            int c = px[i];
+            if ((c >>> 24) == 0) continue;
+            double r = (c >> 16) & 255, g = (c >> 8) & 255, b = c & 255;
+            double Y = 0.299 * r + 0.587 * g + 0.114 * b;
+            double[] o = {r, g, b};
+            for (int k = 0; k < 3; k++) {
+                double v = o[k] + (Y - o[k]) * desat;
+                v = (v + (150 - v) * flat) * gain * tint[k] + lift;
+                double sil = Y * 0.36 + (k == 2 ? 40 : 32);
+                o[k] = sil + (v - sil) * amount;
+            }
+            px[i] = (c & 0xff000000) | (clamp(o[0]) << 16) | (clamp(o[1]) << 8) | clamp(o[2]);
+        }
     }
 
     /** Landmark pixels of the "towers" model: warm (R - B >= -2) inside the hero range, above its foot. */

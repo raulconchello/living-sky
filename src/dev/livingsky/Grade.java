@@ -47,8 +47,19 @@ final class Grade {
         double w = Math.round(DaylightGrade.weight(sp.cover) * 4) / 4.0;
         int side = DaylightGrade.side(sp.sunX);
         double amount = Math.round(DaylightGrade.amount(sp.el) * 10) / 10.0;
-        if (amount <= 0 && !DaylightGrade.towers(h)) return;   // the towers landmark keeps its dusk silhouette
         String doc = in.sky.day;
+        if (h.painted) { // already in colour: only overcast, low sun and dusk act on it
+            String key = "p1|" + sha(doc) + "|" + w + "|" + amount + "|" + sk.getWidth() + "x" + sk.getHeight();
+            apply(sk, key, true, () -> {
+                int W = sk.getWidth(), H = sk.getHeight();
+                int[] px = new int[W * H];
+                sk.getPixels(px, 0, W, 0, 0, W, H);
+                DaylightGrade.painted(px, W, H, w, amount);
+                return px;
+            });
+            return;
+        }
+        if (amount <= 0 && !DaylightGrade.towers(h)) return;   // the towers landmark keeps its dusk silhouette
         String key = "v5|" + sha(doc) + "|" + hintsKey(h) + "|" + w + "|" + side + "|" + amount + "|" + sk.getWidth() + "x" + sk.getHeight();
         apply(sk, key, true, () -> {
             int W = sk.getWidth(), H = sk.getHeight();

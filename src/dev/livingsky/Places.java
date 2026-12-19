@@ -48,6 +48,7 @@ final class Places {
         org.json.JSONArray w = d.optJSONArray("water");
         if (w != null && w.length() == 4) h.water = new double[]{w.optDouble(0), w.optDouble(1), w.optDouble(2), w.optDouble(3)};
         h.softHero = d.optBoolean("softHero", true);
+        h.painted = d.optBoolean("painted", false);
         h.heroModel = d.has("heroModel") ? d.optString("heroModel") : null;
         JSONObject t = d.optJSONObject("towers");
         if (t != null) {

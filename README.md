@@ -58,6 +58,6 @@ city as the example.
 ## Credits
 
 Weather data by [Open-Meteo](https://open-meteo.com) (CC BY 4.0); in Germany, DWD radar and station data via [Bright Sky](https://brightsky.dev). Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright)
-contributors; place names also via [Nominatim](https://nominatim.org) and [Photon](https://photon.komoot.io). [AndroidSVG](https://bigbadaboom.github.io/androidsvg/) (Apache 2.0). [Inter](https://rsms.me/inter/) font (OFL).
+contributors; place names also via [Nominatim](https://nominatim.org) and [Photon](https://photon.komoot.io). Painted day skylines are drawn from photos on [Wikimedia Commons](https://commons.wikimedia.org); authors and licences are in each city's JSON (`credits`). [AndroidSVG](https://bigbadaboom.github.io/androidsvg/) (Apache 2.0). [Inter](https://rsms.me/inter/) font (OFL).
 
 MIT License.

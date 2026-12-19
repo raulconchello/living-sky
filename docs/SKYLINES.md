@@ -30,6 +30,21 @@ Optional:
 
 See [`barcelona.json`](../assets/skylines/barcelona.json) for a full example.
 
+### Painted day skylines
+
+With `"daylight": {"painted": true}` the day SVG is drawn in full colour, with its own materials and sunlight, and the
+app does not recolour it. Only the weather and the hour act on it: overcast flattens and cools it, low sun warms it, and
+dusk fades it into a dark silhouette before the night skyline. See [`malgrat.json`](../assets/skylines/malgrat.json).
+
+- **Draw it from the real place:** photos with an open licence (Wikimedia Commons) and OpenStreetMap. Get the
+  buildings, materials, roofs, trees and the shore right, at real proportions next to the landmark.
+- **Light it from the real side:** where the sun stands for that view over most of the day.
+- **Credit the photos** in the JSON: `"credits": [{"photo", "author", "licence", "url"}]`.
+- **Tools** in [`tools/daypaint/`](../tools/daypaint):
+  - `malgrat.py` is a worked example: a generator that keeps the hand-drawn landmark and rebuilds the town.
+  - `svgpack.py` merges shapes that share a colour into one path, so the file stays small without changing how it looks.
+  - `preview.sh <id> <day.svg> <dir>` shows the new skyline on the current card and in sun, overcast, low sun and dusk.
+
 ## SVG
 
 ![Canvas](img/canvas.svg)
