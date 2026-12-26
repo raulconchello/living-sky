@@ -701,13 +701,35 @@ def castle(out):
     out.append(P(SP(109)[0], K["door"]))
 
 
+# The measured drawing ends the churches at y 124.5 (Colegiata) and 130 (Carmen), above the roofs of the front row
+# (about 129.7 and up): the slope houses behind then showed under them, as if the churches stood on their roofs.
+# Their walls go on down to the street, behind the front row, to FOOT.
+FOOT = 136.0
+
+
+def foot(out, i, fill, top):
+    """Continue element i's walls straight down from its base (top) to FOOT."""
+    pts = SP(i)[0]
+    xs = [x for x, y in pts if y >= top - 0.05]
+    if xs:
+        out.append(R(min(xs), top - 0.05, max(xs), FOOT, fill))
+
+
 def colegiata(out):
+    # the walls down to the street, behind the front row of houses
+    foot(out, 713, C['side'], 124.5)
+    foot(out, 730, C['lit2'], 124.5)
+    foot(out, 724, C['lit'], 124.5)
+    foot(out, 727, C['lit'], 124.5)
+    foot(out, 721, C['lit'], 124.5)
+    foot(out, 722, C['recess'], 124.5)
+    out.append(R(177.95, 124.4, 179.65, FOOT, C['deep']))                           # the door goes on down
     # nave: the long hall church, its side wall seen at an angle (a little less lit), buttresses, chapels
     nave = SP(713)[0]
     out.append(P(nave, C['side']))
     for bx in (155.2, 160.4, 165.6):
-        out.append(R(bx, 100.2, bx + 1.5, 124.5, C['lit2']))
-        out.append(R(bx - 0.5, 100.2, bx, 124.5, C['shade'], 0.6))
+        out.append(R(bx, 100.2, bx + 1.5, FOOT, C['lit2']))
+        out.append(R(bx - 0.5, 100.2, bx, FOOT, C['shade'], 0.6))
     out.append(R(152, 103.5, 155, 104.1, C['roofS']))
     for wx in (157.6, 162.8, 167.5):
         out.append(P([(wx, 104.2), (wx, 102.4), (wx + 0.5, 101.8), (wx + 1.0, 102.4), (wx + 1.0, 104.2)], C['win']))
@@ -784,9 +806,11 @@ def colegiata(out):
     out.append(P(arch, C['recess']))
     out.append(P(clip(arch, 175.7, 103.9, 176.4, 124.5), C['lit2']))               # left reveal catches the sun
     out.append(P(clip(arch, 181.1, 103.9, 181.9, 124.5), '#8c6e4b'))
+    out.append(R(175.7, 124.4, 176.4, FOOT, C['lit2']))
+    out.append(R(181.1, 124.4, 181.9, FOOT, '#8c6e4b'))
     out.append(R(176.5, 111.6, 181.1, 112.3, C['light']))                           # entablature
     for cx_ in (176.7, 177.4, 180.1, 180.8):                                       # columns
-        out.append(R(cx_, 112.3, cx_ + 0.42, 124.5, C['light']))
+        out.append(R(cx_, 112.3, cx_ + 0.42, FOOT, C['light']))
     out.append(P([(177.9, 111.6), (177.9, 107.6), (178.8, 106.6), (179.7, 107.6), (179.7, 111.6)], '#7d6244'))
     out.append(P([(178.45, 111.2), (178.4, 108.6), (178.8, 107.9), (179.2, 108.6), (179.15, 111.2)], C['light']))
     out.append(R(177.0, 106.0, 180.6, 106.5, C['light'], 0.8))
@@ -811,17 +835,21 @@ def colegiata(out):
 
 
 def carmen(out):
+    # the walls down to the street, behind the front row of houses
+    foot(out, 735, CA['shade'], 130)
+    foot(out, 736, CA['lit'], 130)
+    foot(out, 737, CA['lit'], 130)
     side = SP(735)[0]
     out.append(P(side, CA['shade']))
-    out.append(R(242.9, 124.5, 247.5, 130, '#8a6c4b', 0.5))
+    out.append(R(242.9, 124.5, 247.5, FOOT, '#8a6c4b', 0.5))
     front = SP(736)[0]
     out.append(P(front, CA['lit']))
-    out.append(R(247.25, 123.0, 259.75, 130, CA['grime'], 0.7))
+    out.append(R(247.25, 123.0, 259.75, FOOT, CA['grime'], 0.7))
     # gable cornice
     out.append(P([(247.0, 106.4), (253.5, 102.0), (260.0, 104.1), (260.0, 104.6), (253.5, 102.5), (247.0, 106.9)],
                  CA['light']))
     # baroque portal: Solomonic columns, niche with the Virgin, oculus
-    out.append(P([(249.2, 130), (249.2, 119.4), (250.2, 118.6), (253.3, 118.6), (254.3, 119.4), (254.3, 130)], CA['light']))
+    out.append(P([(249.2, FOOT), (249.2, 119.4), (250.2, 118.6), (253.3, 118.6), (254.3, 119.4), (254.3, FOOT)], CA['light']))
     out.append(P([(251.2, 118.6), (251.2, 116.3), (251.75, 115.7), (252.3, 116.3), (252.3, 118.6)], '#7f6446'))
     out.append(R(251.55, 116.4, 251.95, 118.4, CA['light']))
     for i in (742,):
@@ -837,7 +865,7 @@ def carmen(out):
     out.append(R(258.5, 98.0, 268.5, 98.4, '#7f6446', 0.5))
     out.append(R(258.1, 113.0, 268.9, 113.75, CA['light']))
     out.append(R(259.4, 88.4, 267.6, 89.25, CA['light']))
-    out.append(R(258.5, 124.0, 268.5, 130, CA['grime'], 0.6))
+    out.append(R(258.5, 124.0, 268.5, FOOT, CA['grime'], 0.6))
     for i in (738, 739, 740):
         for sp in SP(i):
             out.append(P(sp, CA['win']))
